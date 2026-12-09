@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>All events | Campus Event Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="topbar">
+        <a class="brand" href="index.html">Campus<span>EventBooking</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="events.html" class="active">Events</a>
+            <a href="bookings.html">My bookings</a>
+        </nav>
+    </header>
+
+    <main id="main" class="wrap">
+        <h1>All events</h1>
+        <form class="card filters" role="search" onsubmit="return false">
+            <div><label for="q">Search</label>
+                <input type="search" id="q" placeholder="e.g. workshop, hall, git">
+            </div>
+            <div><label for="cat">Category</label>
+                <select id="cat">
+                    <option value="">All</option>
+                </select>
+            </div>
+            <div><label for="from">From date</label>
+                <input type="date" id="from">
+            </div>
+            <div style="flex:0"><button class="btn outline" type="button" id="clear">Clear filters</button></div>
+        </form>
+        <p id="count" class="meta" aria-live="polite"></p>
+        <div id="list" class="grid"></div>
+    </main>
+
+    <footer class="foot">Campus Event Booking &middot; Level 5 Software Engineering project</footer>
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/events.js"></script>
+</body>
+
+</html>
