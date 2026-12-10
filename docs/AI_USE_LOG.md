@@ -15,7 +15,7 @@ The module asks for responsible use of AI tools, so this file records where AI h
 |---|---|---|---|---|
 | 2026-12-09 | Lucky | Claude | Explained the project steps and helped write the HTML, CSS and JavaScript for the site, step by step in VS Code | Typed and saved every file, ran it in Live Server, tested booking and cancelling, fixed the missing-file errors |
 | 2026-12-09 | Lucky | Claude | Drafted `PROJECT_OVERVIEW.md` and `ARCHITECTURE.md` | Read both files, checked the booking rules against the code, fixed anything wrong. |
-| 2026-12-09 | Sujit | Claude | Drafted `STAKEHOLDERS_AND_USERS.md` and `UI_DESIGN_AND_WIREFRAMES.md` | |
+| 2026-12-09 | Sujit | Claude | Drafted `STAKEHOLDERS_AND_USERS.md` and `UI_DESIGN_AND_WIREFRAMES.md` |Read both files, edited them to match what our team discussed, and checked the wireframes against the real site. |
 | 2026-12-09 | Rakshya | Claude | Drafted `REQUIREMENTS.md`, `TEST_PLAN.md` and `README.md` | |
 
 ## Reflection (each person completes one paragraph)
@@ -25,3 +25,9 @@ The module asks for responsible use of AI tools, so this file records where AI h
 - **What it got wrong or what I had to fix:** The first PHP and MySQL version did not work on our XAMPP setup, so we switched to a static site. I also had to fix missing-file errors and a deleted store.js myself.
 - **What I learned and could now do without AI:** I can now create a branch, commit, push and open a pull request without help, and I understand how the booking rules in store.js work.
 - **Risks I noticed (accuracy, security, honesty about authorship):** AI code can look right but be wrong, so I tested it. I also have to be honest in the report about which parts AI helped draft and make sure I can explain all of it.
+
+### Sujit
+- What AI did well: gave me a first draft of the stakeholders, personas and wireframes quickly, so I had something to work from.
+- What it got wrong or I had to fix: parts were generic, so I changed them to match our real users and what our team discussed.
+- What I learned: how to use branches, commits and pull requests, and that AI output is only a draft until a person checks it.
+- Risks: it can sound confident and still be wrong, so I check everything before it goes into the project.
