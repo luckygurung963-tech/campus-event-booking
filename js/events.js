@@ -29,9 +29,8 @@ function render() {
     }).sort(function (a, b) { return (a.date + a.time) < (b.date + b.time) ? -1 : 1; });
 
     listEl.innerHTML = shown.map(eventCardHtml).join('');
-    countEl.textContent = shown.length === 0 ? 'No events match your search.' : shown.length + ' events found';
+   countEl.textContent = shown.length === 0 ? 'No events match your search.' : shown.length + (shown.length === 1 ? ' event found' : ' events found');
 }
-
 qEl.addEventListener('input', render);
 catEl.addEventListener('change', render);
 fromEl.addEventListener('change', render);
