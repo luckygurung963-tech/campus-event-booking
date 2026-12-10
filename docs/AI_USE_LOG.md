@@ -2,7 +2,7 @@
 
 **Status:** Team document. Each member adds their own rows.
 The module asks for responsible use of AI tools, so this file records where AI helped, what we checked, and what we changed.
-*Status:* Drafted with AI assistance, then reviewed and edited by Sujit. AI use is recorded in docs/AI_USE_LOG.md.
+
 ## Rules the team follows
 1. AI output is a draft. A person reads it, tests it and edits it before it is committed.
 2. We commit only work we understand and can explain in the presentation.
