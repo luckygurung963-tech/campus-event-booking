@@ -16,7 +16,9 @@ The module asks for responsible use of AI tools, so this file records where AI h
 | 2026-12-09 | Lucky | Claude | Explained the project steps and helped write the HTML, CSS and JavaScript for the site, step by step in VS Code | Typed and saved every file, ran it in Live Server, tested booking and cancelling, fixed the missing-file errors |
 | 2026-12-09 | Lucky | Claude | Drafted `PROJECT_OVERVIEW.md` and `ARCHITECTURE.md` | Read both files, checked the booking rules against the code, fixed anything wrong. |
 | 2026-12-09 | Sujit | Claude | Drafted `STAKEHOLDERS_AND_USERS.md` and `UI_DESIGN_AND_WIREFRAMES.md` |Read both files, edited them to match what our team discussed, and checked the wireframes against the real site. |
-| 2026-12-09 | Rakshya | Claude | Drafted `REQUIREMENTS.md`, `TEST_PLAN.md` and `README.md` | |
+| 2026-12-09 | Raksha | Claude | Drafted `REQUIREMENTS.md`, `TEST_PLAN.md` and `README.md` | Manually executed all 30 test cases, recorded the results and collected screenshot evidence. |
+| 2026-12-10 | Raksha | ChatGPT | Provided testing guidance, debugging support and GitHub instructions | Tested the website in Chrome and Safari, fixed the event count grammar bug in `js/events.js` and verified the fix through retesting. |
+
 
 ## Reflection (each person completes one paragraph)
 
@@ -31,3 +33,9 @@ The module asks for responsible use of AI tools, so this file records where AI h
 - What it got wrong or I had to fix: parts were generic, so I changed them to match our real users and what our team discussed.
 - What I learned: how to use branches, commits and pull requests, and that AI output is only a draft until a person checks it.
 - Risks: it can sound confident and still be wrong, so I check everything before it goes into the project.
+
+### Raksha
+- **What AI did well:** AI helped me understand the testing process, prepare test cases and troubleshoot problems step by step.
+- **What it got wrong or what I had to fix:** I found an incorrect event count message displaying "1 events found". I corrected the JavaScript code and retested the website to confirm the fix.
+- **What I learned:** I developed practical skills in functional testing, input validation, responsive testing, cross-browser testing and using GitHub for version control.
+- **Risks:** AI-generated suggestions are not always accurate. I manually checked the results and recorded the XSS security test as partially passed because safe rendering could not be fully verified.
