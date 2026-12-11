@@ -2,7 +2,7 @@
 
 **Author:** uparkoti-collab
 **Related issues:** #6 / #18 Identify stakeholders and target users
-**Status:** Draft prepared with AI assistance (Claude). The author must read it, change it to match what the team really discussed, and make it their own before merging. AI use is recorded in `docs/AI_USE_LOG.md`.
+*Status:* Drafted with AI assistance (Claude), then reviewed and edited by Sujit. AI use is recorded in docs/AI_USE_LOG.md.
 
 ## 1. Stakeholders
 | Stakeholder | Interest | Influence | What they need from the site |
