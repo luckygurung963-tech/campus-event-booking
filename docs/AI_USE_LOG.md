@@ -16,7 +16,6 @@ The module asks for responsible use of AI tools, so this file records where AI h
 | 2026-12-09 | Lucky | Claude | Explained the project steps and helped write the HTML, CSS and JavaScript for the site, step by step in VS Code | Typed and saved every file, ran it in Live Server, tested booking and cancelling, fixed the missing-file errors |
 | 2026-12-09 | Lucky | Claude | Drafted `PROJECT_OVERVIEW.md` and `ARCHITECTURE.md` | Read both files, checked the booking rules against the code, fixed anything wrong. |
 | 2026-12-09 | Sujit | Claude | Drafted `STAKEHOLDERS_AND_USERS.md` and `UI_DESIGN_AND_WIREFRAMES.md` |Read both files, edited them to match what our team discussed, and checked the wireframes against the real site. |
-
 | 2026-12-09 | Raksha | Claude | Drafted `REQUIREMENTS.md`, `TEST_PLAN.md` and `README.md` | Manually executed all 30 test cases, recorded the results and collected screenshot evidence. |
 | 2026-12-10 | Raksha | ChatGPT | Provided testing guidance, debugging support and GitHub instructions | Tested the website in Chrome and Safari, fixed the event count grammar bug in `js/events.js` and verified the fix through retesting. |
 
